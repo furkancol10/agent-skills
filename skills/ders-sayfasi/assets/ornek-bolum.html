@@ -1,0 +1,44 @@
+<section class="bolum" id="ornek" data-title="1. Örnek Konu">
+<h2>Örnek konu: önbellek (cache)</h2>
+
+<h3>Önbellek ne işe yarar?</h3>
+<p><b>Önbellek (cache)</b>, sık kullanılan veriyi işlemciye yakın tutan küçük ve hızlı bellektir.</p>
+
+<div class="kutu benzetme"><p class="kutu-baslik">💡 Benzetme</p>
+<p>Sık baktığın kitabı kütüphane yerine masanda tutmak.</p></div>
+
+<div class="anim" role="group" aria-label="Önbellek okuma akışı">
+<ol>
+<li data-adim="İşlemci adresi ister.">İstek</li>
+<li data-adim="Önbellekte yoksa ıskalama (miss) olur.">Iskalama</li>
+<li data-adim="Veri ana bellekten getirilip önbelleğe yazılır.">Getir ve sakla</li>
+</ol>
+</div>
+
+<table>
+<tr><th>Durum</th><th>Sonuç</th></tr>
+<tr><td>İsabet (hit)</td><td>Veri önbellekten hemen okunur.</td></tr>
+<tr><td>Iskalama (miss)</td><td>Ana belleğe gidilir.</td></tr>
+</table>
+
+<pre><code>ortalama_sure = isabet_suresi + iskalama_orani * iskalama_cezasi</code></pre>
+
+<div class="kutu dikkat"><p class="kutu-baslik">⚠️ Dikkat</p>
+<p>Iskalama oranı ile isabet oranını karıştırma; toplamları 1 eder.</p></div>
+
+<div class="kutu sinav"><p class="kutu-baslik">✍️ Sınavda böyle yaz</p>
+<p>Tanım, ne işe yarar, faydası, örnek: "Önbellek hızlı küçük bellektir; ortalama erişim süresini düşürür. Örnek: işlemcideki L1."</p></div>
+
+<div class="kutu not-al"><p class="kutu-baslik">📝 Burayı not al</p>
+<ul>
+<li>Önbellek = küçük, hızlı, işlemciye yakın bellek.</li>
+<li>Amaç: ortalama erişim süresini düşürmek.</li>
+</ul></div>
+
+<h3>Kendini test et</h3>
+<details class="soru"><summary>Iskalama olunca ne olur?</summary><div class="cevap">Veri ana bellekten getirilir ve önbelleğe yazılır.</div></details>
+<div class="kartlar">
+<div class="kart"><div class="on">Hit nedir?</div><div class="arka">Aranan verinin önbellekte bulunması</div></div>
+<div class="kart"><div class="on">Miss nedir?</div><div class="arka">Aranan verinin önbellekte bulunmaması</div></div>
+</div>
+</section>

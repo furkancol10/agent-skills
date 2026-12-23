@@ -5,6 +5,7 @@ Claude Code skills built while working on AI/RAG projects. Each skill lives in `
 | Skill | What it does |
 |---|---|
 | [`proje-teslim-raporu`](skills/proje-teslim-raporu/SKILL.md) | Produces a detailed project handover report as a PDF with a team of agents: a fact-sheet agent, parallel section writers, an editor that merges them, and a separate layout-QA agent that checks the PDF pages for overflow and broken breaks. The main session only plans and reviews. Reports default to Turkish. |
+| [`ders-sayfasi`](skills/ders-sayfasi/SKILL.md) | Turns course PDFs into a single offline, interactive study page (HTML): explanations, note boxes, step animations, self-test questions and flashcards, built and verified by a team of agents. Turkish. |
 
 ## Install
 
